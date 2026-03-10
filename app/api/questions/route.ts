@@ -5351,17 +5351,7 @@ const questions = [
     "explanation": "Volgens de F-gassenverordening (EU) nr. 517/2014, moeten stationaire koelapparatuur die meer dan 300 kg koelmiddel bevat regelmatig gecontroleerd worden op lekdichtheid om mogelijke emissie van krachtige broeikasgassen te voorkomen. \n\nMet een lekdetectiesysteem gaat de frequentie van de controles terug van 12 naar 6 maanden. Een lekdetectiesysteem spoort automatisch lekken op en waarschuwt de exploitant. De reden waarom het om de zes maanden moet worden gecontroleerd, is om eventuele lekkages op tijd te identificeren, ervoor te zorgen dat het systeem correct werkt en om te voldoen aan de milieuvoorschriften. \n\nWanneer een lek daadwerkelijk is ontdekt en hersteld, moet er binnen een maand een controle plaatsvinden om te verifiëren dat de reparatie succesvol was. Dit zorgt ervoor dat er geen verdere koelmiddeluitstoot plaatsvindt die schadelijk kan zijn voor het milieu. \n\nHiermee wordt dus twee keer de lekdichtheidscontrole verhoogd: een routinecontrole elke zes maanden en een aanvullende controle binnen een maand na een reparatie."
   }
 ]
-export async function GET() {
-  // Simulate a slight delay to mimic a real API call
-  await new Promise((resolve) => setTimeout(resolve, 500))
-
-  return NextResponse.json(questions)
-}
-
 
 export async function GET() {
-  // Simulate a slight delay to mimic a real API call
-  await new Promise((resolve) => setTimeout(resolve, 500))
-
   return NextResponse.json(questions)
 }
